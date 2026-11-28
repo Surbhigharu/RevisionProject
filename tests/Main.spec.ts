@@ -16,6 +16,6 @@ const login = new Login(page);
 await login.loginfs(email,password)
 
 await expect(page).toHaveURL(/inventory/);
-await page.pause();
+//await page.pause();
 })
 }
